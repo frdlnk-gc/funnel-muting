@@ -1,0 +1,130 @@
+{
+ "firma": "MUTING",
+ "firma_genitiv": "von MUTING",
+ "stelle": "Planungsingenieur (m/w/d) für Verkehrsanlagen und Wasserwirtschaft",
+ "ort": "Magdeburg",
+ "plz": "39124",
+ "branche": "strassen_tiefbau",
+ "stelle_id": 1592,
+ "farbe_primary": "#1171B7",
+ "farbe_secondary": "#0A3F66",
+ "region_badge": "Magdeburg & Umgebung",
+ "benefit_top": "Jeden letzten Freitag im Monat frei",
+ "benefits": [
+  "Jeden letzten Freitag im Monat frei, für das ganze Team bei vollem Gehalt",
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Projekte mit Sinn: abwechslungsreich, anspruchsvoll und in der Region sichtbar",
+  "Raum für deine Ideen und Weiterentwicklung, z. B. durch Fortbildungen",
+  "Einarbeitung für Berufseinsteiger (m/w/d)",
+  "Flache Hierarchien & freundliches Arbeitsklima",
+  "Regelmäßige Firmenfeiern & Mitarbeiter-Events (z. B. Teambuilding-Aktivitäten)",
+  "Kostenfreie Ladesäulen auf dem Hof für dein E-Auto"
+ ],
+ "aufgaben": [
+  "Du planst Projekte in den Bereichen Verkehrsanlagen und Wasserwirtschaft, von der ersten Idee bis zur fertigen Ausführungsplanung",
+  "Du bearbeitest Verkehrsanlagen und Ingenieurbauwerke nach HOAI über alle Leistungsphasen (1–9)",
+  "Du stimmst dich mit öffentlichen Auftraggebern, Behörden und allen Projektbeteiligten ab und unterstützt bei Fördermittelanträgen",
+  "Im besten Fall begleitest du deine Projekte auch auf der Baustelle (Bauleitung, örtliche Bauüberwachung). Kein Muss: Dann liegt dein Schwerpunkt in der Planung"
+ ],
+ "anforderung": "Du hast ein Studium im Bauingenieurwesen oder einer vergleichbaren Fachrichtung abgeschlossen. Idealerweise bringst du ein bis zwei Jahre Erfahrung in der Verkehrsanlagenplanung oder der Wasserwirtschaft mit, als Berufseinsteiger (m/w/d) wirst du gern eingearbeitet. Du arbeitest gern selbstständig, behältst den Überblick, gehst offen auf Menschen zu, sprichst sehr gut Deutsch und hast einen Führerschein der Klasse B.",
+ "fachrichtungen_frage": "Was ist dein fachlicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Bauingenieurwesen",
+   "icon": "🏗️",
+   "qualifikationen": [
+    {
+     "label": "Mit Erfahrung in Verkehrsanlagen oder Wasserwirtschaft",
+     "icon": "🏅"
+    },
+    {
+     "label": "Mit anderer Berufserfahrung",
+     "icon": "🎓"
+    },
+    {
+     "label": "Berufseinsteiger (m/w/d)",
+     "icon": "📘"
+    }
+   ]
+  },
+  {
+   "label": "Vergleichbare Fachrichtung",
+   "icon": "💧",
+   "qualifikationen": [
+    {
+     "label": "Mit Erfahrung in Verkehrsanlagen oder Wasserwirtschaft",
+     "icon": "🏅"
+    },
+    {
+     "label": "Mit anderer Berufserfahrung",
+     "icon": "🎓"
+    },
+    {
+     "label": "Berufseinsteiger (m/w/d)",
+     "icon": "📘"
+    }
+   ]
+  },
+  {
+   "label": "Anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Studium in anderem Fach",
+     "icon": "🎓"
+    },
+    {
+     "label": "Ausbildung / Techniker",
+     "icon": "📐"
+    },
+    {
+     "label": "Mehrjährige Praxis ohne Studium",
+     "icon": "💪"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "1990",
+    "label": "gegründet"
+   },
+   {
+    "zahl": "30+",
+    "label": "Jahre Erfahrung"
+   }
+  ],
+  "text": "MUTING ist ein unabhängiges Ingenieurbüro in Magdeburg und realisiert seit über 30 Jahren anspruchsvolle Projekte, überwiegend für die öffentliche Hand: von Straßen und Radwegen über Kanäle und Pumpwerke bis hin zum Hochwasserschutz. Vieles davon kannst du später in der Region sehen und nutzen."
+ },
+ "kunde_tab": "165 MUTING Magdeburg",
+ "quelle": "https://muting.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/portal/lp-hero-plaene.jpg",
+ "bilder": [
+  "img/portal/lp-01-vermessung-baustelle.jpg",
+  "img/portal/lp-02-besprechung-bildschirm.jpg",
+  "img/portal/lp-07-team-planbesprechung.jpg",
+  "img/portal/lp-03-hochwasserschutz.jpg",
+  "img/portal/lp-04-cad-arbeitsplatz.jpg",
+  "img/portal/lp-05-baustellentermin.jpg",
+  "img/portal/lp-06-ladesaeule.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Magdeburg (39124)"
+ },
+ "meta_geo": [
+  "Rothenseer Straße 24, 39124 Magdeburg"
+ ]
+}
