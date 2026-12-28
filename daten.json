@@ -17,7 +17,7 @@
   "Raum für deine Ideen und Weiterentwicklung, z. B. durch Fortbildungen",
   "Einarbeitung für Berufseinsteiger (m/w/d)",
   "Flache Hierarchien & freundliches Arbeitsklima",
-  "Regelmäßige Firmenfeiern & Mitarbeiter-Events (z. B. Teambuilding-Aktivitäten)",
+  "Regelmäßige Firmenfeiern & Team-Events (z. B. Teambuilding-Aktivitäten)",
   "Kostenfreie Ladesäulen auf dem Hof für dein E-Auto"
  ],
  "aufgaben": [
@@ -75,7 +75,8 @@
     },
     {
      "label": "Ausbildung / Techniker",
-     "icon": "📐"
+     "icon": "📐",
+     "anzeige": "Ausbildung / Techniker (m/w/d)"
     },
     {
      "label": "Mehrjährige Praxis ohne Studium",
